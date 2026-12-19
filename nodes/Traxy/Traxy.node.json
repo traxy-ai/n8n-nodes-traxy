@@ -1,0 +1,20 @@
+{
+	"node": "n8n-nodes-traxy.traxy",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Sales"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/traxy-ai/n8n-nodes-traxy#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.traxy.ai/api-reference/overview"
+			}
+		]
+	}
+}
