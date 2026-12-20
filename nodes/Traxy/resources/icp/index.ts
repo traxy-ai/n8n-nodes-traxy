@@ -14,7 +14,7 @@ const operationForIcp: INodeProperties = {
 		{
 			name: 'Get Active',
 			value: 'get',
-			action: 'Get the active ICP',
+			action: 'Get active ICP',
 			description: 'Get the active ideal customer profile configuration',
 			routing: { request: { method: 'GET', url: '/customer/icp' } },
 		},

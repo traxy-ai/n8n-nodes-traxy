@@ -14,7 +14,7 @@ const operationForAccount: INodeProperties = {
 		{
 			name: 'Get',
 			value: 'get',
-			action: 'Get an account',
+			action: 'Get account',
 			description: 'Get one company account summary with its top visible leads',
 			routing: {
 				request: {

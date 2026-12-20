@@ -41,6 +41,50 @@ List operations support **Limit** and **Return All** (cursor pagination through 
 
 To react to new qualified leads instead of polling, traxy can push lead events to an n8n Webhook node. See [traxy n8n integration](https://docs.traxy.ai/integrations/n8n).
 
+## Example workflow
+
+This workflow runs every morning and reads the qualified leads found in the last day, so you can route them to Slack, a CRM, or email in the next node. Import it in n8n with **Import from File**, or paste the JSON onto the canvas, then select your traxy API credential on the traxy node.
+
+~~~json
+{
+  "name": "traxy qualified leads daily",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "days", "triggerAtHour": 8 }] }
+      },
+      "id": "6d0f0a51-0c1e-4a57-9d8e-2f3a5b7c9e01",
+      "name": "Every Morning",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "resource": "lead",
+        "operation": "getAll",
+        "returnAll": true,
+        "filters": {
+          "tier": "QUALIFIED",
+          "dateFrom": "={{ $now.minus({ days: 1 }).toISO() }}"
+        }
+      },
+      "id": "6d0f0a51-0c1e-4a57-9d8e-2f3a5b7c9e02",
+      "name": "traxy",
+      "type": "n8n-nodes-traxy.traxy",
+      "typeVersion": 1,
+      "position": [220, 0]
+    }
+  ],
+  "connections": {
+    "Every Morning": {
+      "main": [[{ "node": "traxy", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {}
+}
+~~~
+
 ## Compatibility
 
 Built with the official n8n node CLI and tested by loading and running the node in n8n 2.50.

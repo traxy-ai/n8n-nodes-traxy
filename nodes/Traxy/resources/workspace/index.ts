@@ -28,7 +28,7 @@ const operationForWorkspace: INodeProperties = {
 		{
 			name: 'Get Latest Qualification Run',
 			value: 'getLatestQualificationRun',
-			action: 'Get the latest qualification run',
+			action: 'Get latest qualification run',
 			description: 'Get the latest qualification run',
 			routing: { request: { method: 'GET', url: '/customer/qualification/runs/latest' } },
 		},

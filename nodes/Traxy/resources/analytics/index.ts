@@ -14,7 +14,7 @@ const operationForAnalytics: INodeProperties = {
 		{
 			name: 'Get Dashboard',
 			value: 'getDashboard',
-			action: 'Get the analytics dashboard',
+			action: 'Get analytics dashboard',
 			description: 'Get aggregate performance metrics',
 			routing: { request: { method: 'GET', url: '/customer/analytics/dashboard' } },
 		},
@@ -38,7 +38,7 @@ const operationForAnalytics: INodeProperties = {
 		{
 			name: 'Get Post Qualified Leads',
 			value: 'getPostQualifiedLeads',
-			action: 'Get qualified leads for a post',
+			action: 'Get qualified leads for post',
 			description: 'List qualified leads for one post',
 			routing: {
 				request: {
@@ -51,7 +51,7 @@ const operationForAnalytics: INodeProperties = {
 		{
 			name: 'Get Post Summary',
 			value: 'getPostSummary',
-			action: 'Get a post summary',
+			action: 'Get post summary',
 			description: 'Get one post summary, including post URL and content text',
 			routing: {
 				request: {

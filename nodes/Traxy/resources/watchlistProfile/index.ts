@@ -14,7 +14,7 @@ const operationForWatchlistProfile: INodeProperties = {
 		{
 			name: 'Get',
 			value: 'get',
-			action: 'Get a watchlist profile',
+			action: 'Get watchlist profile',
 			description: 'Get one tracked profile with relationship and follower metadata',
 			routing: {
 				request: {

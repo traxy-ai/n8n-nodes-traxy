@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-traxy",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "n8n community node for traxy, the AI GTM engine for B2B teams. Read leads, lead signals, accounts, watchlist profiles, analytics, meetings, and content posts from the traxy REST API.",
 	"license": "MIT",
 	"homepage": "https://traxy.ai",

@@ -14,7 +14,7 @@ const operationForLead: INodeProperties = {
 		{
 			name: 'Get',
 			value: 'get',
-			action: 'Get a lead',
+			action: 'Get lead',
 			description: 'Get one API-visible lead by ID',
 			routing: {
 				request: { method: 'GET', url: '=/customer/leads/{{ toPathSegment($parameter.leadId) }}' },
